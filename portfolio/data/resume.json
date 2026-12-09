@@ -1,0 +1,104 @@
+{
+  "name": "Nakkanti TataRao",
+  "contact": {
+    "location": "Sathupally, Telangana",
+    "email": "thataraonakkanti@gmail.com",
+    "phone": "8555825900"
+  },
+  "objective": "Computer Science graduate with a foundation in algorithms, data structures, object-oriented programming, and core computer science concepts. Interested in building useful software projects, learning emerging technologies, and applying technical skills in a professional environment.",
+  "academics": [
+    {
+      "title": "B.Tech in Computer Science",
+      "institution": "Mother Teresa Institute of Science & Technology",
+      "date": "2024 – 2026",
+      "gpa": "7.3 / 10",
+      "notes": "Relevant Coursework: Data Structures & Algorithms, Operating Systems, Computer Networks, Machine Learning, Database Systems, Artificial Intelligence."
+    },
+    {
+      "title": "Intermediate (MPC)",
+      "institution": "Gayatri Junior College, Sathupally",
+      "date": "2020 – 2022",
+      "gpa": "56%"
+    },
+    {
+      "title": "SSC",
+      "institution": "Sathupally",
+      "date": "",
+      "gpa": "10 / 10"
+    }
+  ],
+  "skills": {
+    "Programming Languages": [
+      "Python",
+      "Java",
+      "C",
+      "C++"
+    ],
+    "Frontend": [
+      "HTML",
+      "CSS"
+    ],
+    "CS Fundamentals": [
+      "Object-Oriented Programming",
+      "Computer Networks",
+      "Machine Learning basics",
+      "Artificial Intelligence",
+      "UiPath"
+    ],
+    "Relevant Coursework": [
+      "Data Structures & Algorithms",
+      "Operating Systems",
+      "Database Systems"
+    ]
+  },
+  "projects": [
+    {
+      "title": "Daily Expense Tracker",
+      "description": "Designed and developed a mobile application to help users record, manage, and monitor daily expenses. Implemented expense categorization and Firebase Authentication for secure user login, with backend integration using API calls.",
+      "tools": [
+        "Flutter",
+        "Firebase Authentication",
+        "Dart"
+      ]
+    }
+  ],
+  "certifications": [
+    "Web Development Certification — Infosys Springboard",
+    "Hackathon Certification — AI & ML and Data Science",
+    "Cisco Networking Academy — Programming Essentials in C",
+    "Python Pro Bootcamp Certification",
+    "IIT Madras — EV Workshop"
+  ],
+  "experience": [
+    {
+      "title": "Technical Club Member",
+      "company": "Mother Teresa Institute of Science & Technology (MIST)",
+      "details": [
+        "Collaborated on embedded systems, AI & ML, and Python projects.",
+        "Led a team of four to develop a personalized education prediction prototype using Python and datasets, with TypeScript and a Flutter dashboard for data visualization."
+      ]
+    },
+    {
+      "title": "Event Volunteer",
+      "company": "Mother Teresa Institute of Science & Technology (MIST)",
+      "details": [
+        "Developed leadership and project management skills by coordinating college events."
+      ]
+    },
+    {
+      "title": "Work Experience",
+      "company": "Cube Associate Company",
+      "details": [
+        "Worked at Cube Associate Company."
+      ]
+    }
+  ],
+  "additional": [
+    "Quick learner and adaptable to new technologies.",
+    "Positive attitude and commitment to continuous learning.",
+    "Tech enthusiast with self-confidence."
+  ],
+  "personal": {
+    "name": "Nakkanti TataRao"
+  }
+}
